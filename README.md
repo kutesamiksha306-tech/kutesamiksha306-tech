@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Samiksha Kute! 👋
 
-<!--
-**kutesamiksha306-tech/kutesamiksha306-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics & Computer Engineering Student | Tech Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! 💚
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a third-year Electronics and Computer Engineering student interested in exploring technology and building practical projects.
+
+## 👩‍💻 About Me
+- 🎓 Electronics & Computer Engineering Student
+- 💡 Interested in Embedded Systems and IoT
+- 🌱 Currently learning Git, GitHub and programming
+- 🔭 Exploring new technologies through projects
+- 🤝 Open to learning and collaboration
+
+## 🛠️ Technical Skills
+- **Programming:** C, Python, Java (include what you know)
+- **Database:** MySQL
+- **Tools:** VS Code, Eclipse, Git, GitHub
+- **Interests:** Embedded Systems, IoT
+
+## 🚀 My Projects
+- Smart Automatic Watering System
+- Posture Detection System using ESP32 and MPU6050
+- SkillSwap – Skill Exchange Platform
+- AI-Based Onion Grading Project
+
+## 📚 Currently Learning
+- Git and GitHub
+- Embedded Systems
+- Internet of Things (IoT)
+- Programming and Problem Solving
+
+## 🌐 Connect With Me
+- GitHub: [My GitHub Profile](https://github.com/kutesamiksha306-tech)
+- LinkedIn: Add your LinkedIn URL here
+
+---
+⭐ Thanks for visiting my profile!
