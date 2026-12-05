@@ -47,3 +47,28 @@ I'm a third-year Electronics and Computer Engineering student interested in expl
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipseide&logoColor=white)
+## 🚀 My Featured Projects
+
+### 1. Smart Automatic Watering System
+- Automatically monitors soil moisture.
+- Controls water supply based on soil conditions.
+- Technologies: Sensors, Relay, Embedded Systems.
+
+### 2. Posture Detection System
+- Detects incorrect body posture.
+- Uses ESP32 and MPU6050 sensor.
+- Technologies: ESP32, MPU6050, IoT.
+
+### 3. SkillSwap
+- A platform for exchanging skills.
+- Uses database tables to manage users and skill requests.
+- Technologies: MySQL, Database Management System.
+
+### 4. AI-Based Onion Grading
+- Helps classify onions based on quality.
+- Uses image-based inspection.
+- Technologies: Image Processing, AI.
+- ## 📫 Connect With Me
+
+ GitHub: https://github.com/kutesamiksha306-tech
+ LinkedIn: https://www.linkedin.com/in/samiksha-kute-574a57328/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BUjK91%2FHdSUWvOZCxRoAqcw%3D%3D
